@@ -1,6 +1,6 @@
 cask "cisum" do
   version "2.1"
-  sha256 "e200413bf0fbedbb3563f3e3610a2a4a997e7d7bfc88bbf82346f5b5e46a3490"
+  sha256 "fd11f1a3f98afd62d37a01b92156ae00c7f8d3388e1a531438f4be89160d0750"
 
   url "https://github.com/cisumapp/cisum/releases/download/macos-v#{version}/cisum-#{version}.zip"
   name "cisum"
